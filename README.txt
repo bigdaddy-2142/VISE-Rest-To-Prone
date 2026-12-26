@@ -1,11 +1,11 @@
-VISE REST TO PRONE v2.1 - CONTROLLER SUPPRESSOR + DIRECT NATIVE
+VISE REST TO PRONE v1.1 - CONTROLLER SUPPRESSOR + DIRECT NATIVE
 ================================================================
-V1 used the trainer's Hold-Crouch Prone branch. The user confirmed
+The original experimental build used the trainer's Hold-Crouch Prone branch. The user confirmed
 that branch does not work, but the trainer's Toggle Prone posture does.
-V2 removes all executable patching and calls the same direct native
+The direct-posture implementation removes executable patching and calls the same direct native
 posture transition from the original trainer instead.
 
-NEW IN V2.1
+NEW IN V1.1
 F7 -> Prone Mode -> Suppress VISE controller hotkeys (default ON).
 This prevents LB+RB (Xbox) / L1+R1 (DualSense) from opening the
 shared VISE Mods hub. F7 still opens the hub. Other F-key shortcuts,
@@ -23,11 +23,11 @@ if Police Lights is removed. Older/unrecognized UI kits fall back
 to stock registration without suppressing the shortcut.
 
 INSTALL / UPDATE
-1. Exit the game completely. Do not hot-swap V1 and V2.
+1. Exit the game completely. Do not hot-swap the native helper.
 2. Extract into the VISE root containing vise.ini, replacing BOTH:
      plugins/rest-to-prone.asi
      scripts/rest-to-prone.luau
-   If updating from V2.0 Direct, only the Luau file changed; the
+   If updating from the previous Direct build, only the Luau file changed; the
    included ASI is byte-for-byte the same.
 3. Disable the trainer's Cut Content Restore Hold-Crouch Prone option.
    Do not use another prone override at the same time. No GTA6 Plus
@@ -39,7 +39,7 @@ INSTALL / UPDATE
    to request native prone. Release, then hold again to stand up.
    Xbox B is the same physical position.
 
-V2 uses VISE's raw Circle recognition, plus the game's native
+The direct-posture implementation uses VISE's raw Circle recognition, plus the game's native
 INPUT_DUCK suppression, only for the long hold (including the
 release frame). A quick tap is unmodified. If your game maps Rest
 to a separate control action, suppression may need further tracing.
@@ -72,7 +72,7 @@ COMPATIBILITY
 The source/ directory is optional and contains the mod, builder,
 and offline mocked tests. Do not copy it into the plugins folder.
 
-V2.1 verification: original Lua prone tests pass. Cross-VM tests
+V1.1 verification: original Lua prone tests pass. Cross-VM tests
 using stock VISE UI kit v0.2 input and hub excerpts pass for both
 event echo modes, keyboard F7, pad shortcut suppression, restoring
 the shortcut, simultaneous input, navigation and Back, persistence,

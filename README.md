@@ -1,10 +1,10 @@
-# VISE Rest to Prone · v2.1
+# VISE Rest to Prone · v1.1
 
 An independent VISE add-on that replaces a long press of Circle (DualSense) / B (Xbox) with a native prone posture toggle. Quick crouch taps are preserved. No separate GTA6 Plus or ViceMenu installation is required.
 
 ## Download
 
-[VISE Rest to Prone v2.1 — Controller Suppressor](VISE-Rest-To-Prone-V2.1-Controller-Suppressor.zip)
+[VISE Rest to Prone v1.1 — Controller Suppressor](VISE-Rest-To-Prone-V1.1-Controller-Suppressor.zip)
 
 ## Installation
 
@@ -25,8 +25,8 @@ When Police Lights v2.2 is installed, its existing shared menu host controls thi
 - VISE Runner Bundle 1.0.0 / ABI 1.3 and UI kit v0.2.
 - The native helper is restricted to its supported GTA VI 1.0.2.1 game build by an exact fingerprint guard.
 - For offline story-mode use. No game files or VISE installation files are distributed.
-- v2.1 updates only the Luau script. The v2.0 native helper is unchanged.
-- Offline mocked tests passed; live gameplay behavior of v2.1 has not been independently verified.
+- v1.1 updates only the Luau script. The native helper from the previous direct-posture build is unchanged.
+- Offline mocked tests passed; live gameplay behavior of v1.1 has not been independently verified.
 
 If the mod fails, check **Status** and **Last transition** in Prone Mode, and check `vise.log`. To uninstall, stand up, close the game, then remove the two installed files. Do not hot-swap the native plugin.
 
